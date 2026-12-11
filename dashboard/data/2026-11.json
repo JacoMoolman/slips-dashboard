@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-12-11T06:54:14.6438224Z",
+  "generated_at": "2026-12-11T10:40:21.6202789Z",
   "slips": [
     {
       "source_file": "20261102_082137.jpg",
@@ -94,6 +94,37 @@
           "description": "Muesli rusks 800g",
           "price": 119.99,
           "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261102_141329.jpg",
+      "store": "Woolworths",
+      "location": "Cavendish",
+      "date": "2026-11-02",
+      "total": 337.27,
+      "discounts": 59.7,
+      "items": [
+        {
+          "description": "Promotional item, description obscured",
+          "price": 139.3,
+          "category": "Unresolved"
+        },
+        {
+          "description": "Salted butter 250g",
+          "price": 68.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Raw walnuts 100g",
+          "price": 69.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Streaky bacon 250g",
+          "price": 58.99,
+          "category": "Meat & Deli"
         }
       ],
       "month": "2026-11"
@@ -635,6 +666,103 @@
       "month": "2026-11"
     },
     {
+      "source_file": "20261120_171243.jpg + 20261120_171248.jpg",
+      "store": "Dis-Chem",
+      "location": "Claremont",
+      "date": "2026-11-16",
+      "total": 355.28,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Mister Sweet cashew and coconut brittle",
+          "price": 22.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Plastic bag maxi",
+          "price": 1.4,
+          "category": "Household"
+        },
+        {
+          "description": "Protex 175g bar soap",
+          "price": 16.0,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Protex 175g bar soap, 4 units",
+          "price": 63.96,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Protex 175g bar soap",
+          "price": 15.99,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Protex Men bar soap, 4 units",
+          "price": 63.96,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Aquafresh toothpaste 100ml",
+          "price": 25.99,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Elastoplast plaster spray",
+          "price": 144.99,
+          "category": "Health & Beauty"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261118_081226.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-17",
+      "total": 405.38,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Pink seedless grapes",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "White seedless grapes 500g",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Smoked gypsy ham 250g",
+          "price": 89.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Halloumi bell pepper",
+          "price": 93.44,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Baby spinach 100g",
+          "price": 19.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Large bananas",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Gorgeous Delicious apples 1.5kg",
+          "price": 36.99,
+          "category": "Produce"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
       "source_file": "20261122_180107.jpg",
       "store": "Pick n Pay",
       "location": "Claremont",
@@ -833,6 +961,27 @@
           "description": "Castle",
           "price": 45.0,
           "category": "Eating out"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261123_151104.jpg",
+      "store": "Mambo's Storage & Home",
+      "location": "Kenilworth",
+      "date": "2026-11-23",
+      "total": 509.98,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Cake dome, 15cm deep",
+          "price": 279.99,
+          "category": "Household"
+        },
+        {
+          "description": "4SL 5.9L rectangular foodsaver",
+          "price": 229.99,
+          "category": "Household"
         }
       ],
       "month": "2026-11"
