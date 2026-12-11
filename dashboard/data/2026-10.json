@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "generated_at": "2026-11-05T18:02:10.651959+00:00",
+  "generated_at": "2026-12-11T06:54:14.6438224Z",
   "slips": [
     {
       "source_file": "20261006_132048.jpg",
@@ -434,6 +434,8 @@
         {"description": "Prawn cocktail 125g (39.99 less 9.99)", "price": 30.00, "category": "Snacks & Treats"}
       ],
       "month": "2026-10"
-    }
+    },
+    {"source_file":"20261120_142904.jpg","store":"Pick n Pay","location":"Claremont","date":"2026-10-04","total":471.83,"discounts":3.0,"items":[{"description":"Snowflake cake wheat flour 5kg","price":84.99,"category":"Pantry & Dry Goods"},{"description":"Mixed chicken portions 12 pack","price":92.34,"category":"Meat & Deli"},{"description":"Organics repair and care conditioner","price":109.99,"category":"Health & Beauty"},{"description":"Carrier bag 24L","price":1.4,"category":"Household"},{"description":"Ecofresh low fat milk","price":32.99,"category":"Dairy & Eggs"},{"description":"Mild dill gherkins 780g","price":54.99,"category":"Pantry & Dry Goods"},{"description":"Plain yoghurt 500g","price":32.99,"category":"Dairy & Eggs"},{"description":"Low fat smooth strawberry yoghurt 6 pack","price":26.99,"category":"Dairy & Eggs"},{"description":"Brotchen roll","price":17.16,"category":"Pantry & Dry Goods"},{"description":"Albany white bread","price":17.99,"category":"Pantry & Dry Goods"}],"month":"2026-10"},
+    {"source_file":"20261120_142853.jpg","store":"Pick n Pay","location":"Claremont","date":"2026-10-19","total":366.9,"discounts":0.0,"items":[{"description":"Ecofresh low fat milk","price":35.99,"category":"Dairy & Eggs"},{"description":"Jungle oats 1kg","price":47.99,"category":"Pantry & Dry Goods"},{"description":"Crisp lettuce heads","price":19.99,"category":"Produce"},{"description":"Prime steak pies, 2 units","price":61.98,"category":"Pantry & Dry Goods"},{"description":"Chicken viennas original","price":89.99,"category":"Meat & Deli"},{"description":"Fatti's & Moni's spaghetti 500g","price":19.99,"category":"Pantry & Dry Goods"},{"description":"Kids banana punnet","price":22.99,"category":"Produce"},{"description":"Steak and kidney pie","price":30.99,"category":"Pantry & Dry Goods"},{"description":"Seeded rolls, 4 pack","price":36.99,"category":"Pantry & Dry Goods"}],"month":"2026-10"}
   ]
 }

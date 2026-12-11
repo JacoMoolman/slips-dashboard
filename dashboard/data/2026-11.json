@@ -1,0 +1,1041 @@
+{
+  "month": "2026-11",
+  "generated_at": "2026-12-11T06:54:14.6438224Z",
+  "slips": [
+    {
+      "source_file": "20261102_082137.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-01",
+      "total": 1133.83,
+      "discounts": 28.0,
+      "items": [
+        {
+          "description": "Gorgeous Delicious apples 1.5kg",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Cadbury Top Deck 80g",
+          "price": 25.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Cadbury Top Deck 80g",
+          "price": 25.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Raw pecans 75g",
+          "price": 64.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Icing sugar 500g",
+          "price": 34.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Bicarbonate of soda 200g",
+          "price": 33.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Nestle condensed milk",
+          "price": 45.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Luxury mixed nuts 500g",
+          "price": 264.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Plain cream cheese 250g",
+          "price": 52.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Large bananas",
+          "price": 37.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sweet potatoes 2kg",
+          "price": 59.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Snapsticks 150g",
+          "price": 152.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Mini chocolate-chip crunches 30g",
+          "price": 18.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Clemengold bag 1kg",
+          "price": 49.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Smoked gypsy ham 250g",
+          "price": 79.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Self-raising flour 1kg",
+          "price": 26.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Muesli rusks 800g",
+          "price": 119.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261105_135539.jpg + 20261105_135543.jpg",
+      "store": "Dis-Chem",
+      "location": "Claremont",
+      "date": "2026-11-05",
+      "total": 246.38,
+      "discounts": 93.56,
+      "items": [
+        {
+          "description": "Dove cotton buds",
+          "price": 24.99,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Skip automatic liquid detergent",
+          "price": 73.59,
+          "category": "Cleaning products"
+        },
+        {
+          "description": "Sunlight dishwashing liquid 750ml, 2 units",
+          "price": 48.62,
+          "category": "Cleaning products"
+        },
+        {
+          "description": "Doom mosquito mats 4 pack, 2 units",
+          "price": 99.18,
+          "category": "Cleaning products"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261105_135531.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-05",
+      "total": 220.96,
+      "discounts": 32.96,
+      "items": [
+        {
+          "description": "Addis floor broom",
+          "price": 59.99,
+          "category": "Cleaning products"
+        },
+        {
+          "description": "Ecofresh low fat milk",
+          "price": 32.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Diced peeled tomatoes 400g, 4 units",
+          "price": 80.0,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Tomato and onion mix 410g, 2 units",
+          "price": 47.98,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261105_211602.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-05",
+      "total": 664.65,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Yoghurt cashew strawberry bar 50g",
+          "price": 19.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Yoghurt almond berry bar 45g",
+          "price": 19.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Yoghurt almond berry bar 45g",
+          "price": 19.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Washed baby spinach",
+          "price": 27.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sliced portabellini mushrooms 250g",
+          "price": 39.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Rosa tomatoes 200g",
+          "price": 28.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Gorgeous Delicious apples 1.5kg",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Diced butternut 500g",
+          "price": 29.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Marrows 800g",
+          "price": 54.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Patty pans 300g",
+          "price": 38.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Medium carrots 500g",
+          "price": 12.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Large bananas",
+          "price": 37.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Broccoli",
+          "price": 31.82,
+          "category": "Produce"
+        },
+        {
+          "description": "Avocados, 2 punnet",
+          "price": 51.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Radish 150g",
+          "price": 24.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Earl Grey tea 40 bags",
+          "price": 59.99,
+          "category": "Tea & coffee"
+        },
+        {
+          "description": "Sultanas 500g",
+          "price": 61.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Raisins 500g",
+          "price": 64.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261105_211623.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-05",
+      "total": 179.99,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Lindt assorted gift 150g",
+          "price": 179.99,
+          "category": "Snacks & Treats"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261109_075753.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-08",
+      "total": 441.9,
+      "discounts": 20.0,
+      "items": [
+        {
+          "description": "Hard cheese 250g",
+          "price": 39.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Hard cheese 250g",
+          "price": 39.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Ground cinnamon 30g",
+          "price": 34.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Sliced portabellini mushrooms 250g",
+          "price": 39.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Marrows 800g",
+          "price": 54.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Soft citrus tray",
+          "price": 84.99,
+          "category": "Produce"
+        },
+        {
+          "description": "White sliced mushrooms 500g",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Large bananas",
+          "price": 37.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Iceberg lettuce",
+          "price": 24.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Thick sliced brown bread",
+          "price": 19.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261120_142957.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-09",
+      "total": 640.2,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Jungle oats 1kg",
+          "price": 46.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Passion fruit drink 750ml",
+          "price": 64.99,
+          "category": "Beverages"
+        },
+        {
+          "description": "All Gold strawberry jam 900g",
+          "price": 89.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Ecofresh low fat milk, 2 units",
+          "price": 71.98,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Classic brown sliced bread 700g",
+          "price": 17.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Harvestime mixed vegetables 900g",
+          "price": 46.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Skinless chicken breast fillet pack",
+          "price": 46.79,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Skinless chicken breast fillet pack",
+          "price": 38.56,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Large eggs, 6 pack, 2 units",
+          "price": 45.98,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Mister Sweet cashew and coconut brittle",
+          "price": 23.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Milk chocolate nougat bar",
+          "price": 25.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Vogue gift wrap 1m x 70cm, 4 units",
+          "price": 119.96,
+          "category": "Household"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261111_074625.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-10",
+      "total": 195.95,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Plain yoghurt 500g",
+          "price": 39.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Three-colour peppers",
+          "price": 46.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Washed baby spinach",
+          "price": 27.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Rosa tomatoes 200g",
+          "price": 28.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Avocados, 2 punnet",
+          "price": 51.99,
+          "category": "Produce"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261115_115320.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-14",
+      "total": 523.38,
+      "discounts": 30.98,
+      "items": [
+        {
+          "description": "Jungle oats 1kg",
+          "price": 46.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Chicken viennas original",
+          "price": 72.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Ecofresh low fat milk, 2 units",
+          "price": 58.0,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "White cheddar pack",
+          "price": 35.4,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "White cheddar pack",
+          "price": 27.9,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Extra virgin oil and seed oil",
+          "price": 74.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Marmite spread 250g, 2 units",
+          "price": 129.98,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Hotdog roll",
+          "price": 13.16,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Cadbury Top Deck slab 80g",
+          "price": 24.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "White serviettes 50 pack",
+          "price": 13.99,
+          "category": "Bathroom and toilet"
+        },
+        {
+          "description": "Low GI wholewheat bread 800g",
+          "price": 24.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Rugby cards",
+          "price": 0.0,
+          "category": "Other"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261115_115315.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-14",
+      "total": 672.88,
+      "discounts": 99.99,
+      "items": [
+        {
+          "description": "Extra creamy milk product 100g, 3 units",
+          "price": 199.98,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "White seedless grapes 500g",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Pink seedless grapes punnet",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Mixed berries 300g",
+          "price": 62.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Raisins 500g",
+          "price": 64.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Sultanas 500g",
+          "price": 61.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Large bananas",
+          "price": 37.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Baby marrows 350g",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Medium carrots 500g",
+          "price": 12.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sliced portabellini mushrooms 250g",
+          "price": 38.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Nicola potatoes 700g",
+          "price": 27.99,
+          "category": "Produce"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261118_081357.jpg + 20261118_081405.jpg",
+      "store": "Dis-Chem",
+      "location": "Claremont",
+      "date": "2026-11-15",
+      "total": 146.44,
+      "discounts": 40.5,
+      "items": [
+        {
+          "description": "Protex 175g bar soap, 2 units",
+          "price": 31.98,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Protex soap 200g aloe",
+          "price": 14.4,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Protex soap 200g fresh",
+          "price": 14.4,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Doom mosquito mats 4 pack",
+          "price": 61.99,
+          "category": "Cleaning products"
+        },
+        {
+          "description": "Domestos lemon bleach 750ml",
+          "price": 23.67,
+          "category": "Cleaning products"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261118_081219.jpg",
+      "store": "My Cavendish",
+      "location": "Cavendish",
+      "date": "2026-11-15",
+      "total": 69.99,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Pumpkin seeds",
+          "price": 69.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261122_180107.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-21",
+      "total": 876.16,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Ecofresh low fat milk, 2 units",
+          "price": 71.98,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Smooth peanut butter, 2 units",
+          "price": 183.98,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Prime haddock steak 500g",
+          "price": 122.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Haddock mornay in sauce",
+          "price": 54.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Chicken fillets, 500g plus 100g",
+          "price": 129.99,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Crispy chunky garlic and herb product",
+          "price": 134.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Skinless chicken fillet breast pack",
+          "price": 45.59,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Skinless chicken fillet breast pack",
+          "price": 41.59,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Skinless chicken fillet breast pack",
+          "price": 40.07,
+          "category": "Meat & Deli"
+        },
+        {
+          "description": "Potjie mix 1kg",
+          "price": 49.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261122_180235.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-22",
+      "total": 948.98,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Dates Zamli",
+          "price": 33.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Raw pine nuts 100g",
+          "price": 144.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Large carrots 1kg",
+          "price": 19.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Marrows 800g",
+          "price": 54.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sliced portabellini mushrooms 250g",
+          "price": 38.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Nectarines, 4 punnet",
+          "price": 47.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Pink seedless grapes punnet",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "White seedless grapes 500g",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Rosa tomatoes 200g",
+          "price": 28.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Large bananas",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Avocados, 2 punnet",
+          "price": 55.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Iceberg lettuce head",
+          "price": 24.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sweet peppers, 2 pack",
+          "price": 34.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Broccoli",
+          "price": 27.15,
+          "category": "Produce"
+        },
+        {
+          "description": "Red string onions",
+          "price": 59.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Muesli rusks 800g",
+          "price": 119.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Thick sliced brown bread",
+          "price": 20.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Bonne Chere pears 250g",
+          "price": 69.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261125_132255.jpg",
+      "store": "Magica Roma",
+      "location": "Pinelands, Cape Town",
+      "date": "2026-11-23",
+      "total": 557.0,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Hawaiian",
+          "price": 170.0,
+          "category": "Eating out"
+        },
+        {
+          "description": "Sorbets",
+          "price": 85.0,
+          "category": "Eating out"
+        },
+        {
+          "description": "Spaghetti Scoglio",
+          "price": 230.0,
+          "category": "Eating out"
+        },
+        {
+          "description": "Mineral water",
+          "price": 0.0,
+          "category": "Eating out"
+        },
+        {
+          "description": "Small sparkling water",
+          "price": 27.0,
+          "category": "Eating out"
+        },
+        {
+          "description": "Castle",
+          "price": 45.0,
+          "category": "Eating out"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261125_132248.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-25",
+      "total": 176.83,
+      "discounts": 3.0,
+      "items": [
+        {
+          "description": "Jungle oats 1kg, 2 units",
+          "price": 93.98,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "White cheddar pack",
+          "price": 32.7,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Ecofresh low fat milk",
+          "price": 32.99,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Brotchen roll",
+          "price": 17.16,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261126_204837.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-26",
+      "total": 372.94,
+      "discounts": 33.96,
+      "items": [
+        {
+          "description": "Baby spinach 100g",
+          "price": 19.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Earl Grey tea 40 bags",
+          "price": 41.99,
+          "category": "Tea & coffee"
+        },
+        {
+          "description": "Nectarines, 4 punnet",
+          "price": 47.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Yellow cling fruit punnet",
+          "price": 59.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Gorgeous Delicious apples 1.5kg",
+          "price": 38.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Pink seedless grapes punnet",
+          "price": 63.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Tuna shredded in vegetable oil, 4 units",
+          "price": 100.0,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261130_073732.jpg",
+      "store": "Pick n Pay",
+      "location": "Claremont",
+      "date": "2026-11-27",
+      "total": 251.48,
+      "discounts": 0.0,
+      "items": [
+        {
+          "description": "Mrs H.S. Ball's original chutney 860g, 2 units",
+          "price": 139.98,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Regular bunny bottle 440ml",
+          "price": 14.49,
+          "category": "Household"
+        },
+        {
+          "description": "Petroleum jelly aloe fresh 100ml",
+          "price": 28.99,
+          "category": "Health & Beauty"
+        },
+        {
+          "description": "Parched block, first cut",
+          "price": 42.63,
+          "category": "Dairy & Eggs"
+        },
+        {
+          "description": "Mister Sweet cashew and coconut brittle",
+          "price": 23.99,
+          "category": "Snacks & Treats"
+        },
+        {
+          "description": "Carrier bag 24L",
+          "price": 1.4,
+          "category": "Household"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261128_101914.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-27",
+      "total": 352.92,
+      "discounts": 15.0,
+      "items": [
+        {
+          "description": "Maille Dijon mustard 215g",
+          "price": 57.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Italian herbs 10g",
+          "price": 35.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Brussels sprouts 300g",
+          "price": 56.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Marrows 800g",
+          "price": 54.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Sweet potatoes 1kg",
+          "price": 35.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Large bananas",
+          "price": 36.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Three-colour peppers",
+          "price": 46.99,
+          "category": "Produce"
+        },
+        {
+          "description": "Cherry tomatoes 200g",
+          "price": 26.99,
+          "category": "Produce"
+        }
+      ],
+      "month": "2026-11"
+    },
+    {
+      "source_file": "20261130_073751.jpg",
+      "store": "Woolworths",
+      "location": "Palmyra Road, Rondebosch",
+      "date": "2026-11-28",
+      "total": 494.97,
+      "discounts": 119.98,
+      "items": [
+        {
+          "description": "Two-ply toilet paper 18 pack, 2 units",
+          "price": 200.0,
+          "category": "Bathroom and toilet"
+        },
+        {
+          "description": "Pitted prunes 500g",
+          "price": 189.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Choice raisins 150g",
+          "price": 67.99,
+          "category": "Pantry & Dry Goods"
+        },
+        {
+          "description": "Garlic powder 55g",
+          "price": 36.99,
+          "category": "Pantry & Dry Goods"
+        }
+      ],
+      "month": "2026-11"
+    }
+  ]
+}
